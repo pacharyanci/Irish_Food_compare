@@ -4,10 +4,3 @@ pandas>=2.0
 sqlalchemy>=2.0
 psycopg2-binary>=2.9
 python-dotenv>=1.0
-
-
-cd "C:\Users\LENOVO\OneDrive\OneDrive - National College of Ireland\Data Visualization Project"
-
-.venv\Scripts\python -m pip install -r dashboard\requirements.txt
-
-.venv\Scripts\python -m streamlit run dashboard\app.py
